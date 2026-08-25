@@ -1,0 +1,12 @@
+{
+  "project_code": "GEOUNED",
+  "project_name": "GEOUNED",
+  "pm_system": {
+    "url": "http://localhost:5000",
+    "mcp_server": "@project-management"
+  },
+  "metadata": {
+    "created_at": "2025-10-22T10:46:40.383834",
+    "created_by": "MCP Server"
+  }
+}
